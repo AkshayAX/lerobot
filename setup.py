@@ -15,6 +15,11 @@
 
 from setuptools import setup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 def get_version_from_toml() -> str:
     """Return the project's version string parsed from `pyproject.toml`.
